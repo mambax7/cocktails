@@ -1,0 +1,7 @@
+
+
+# Qodana development configuration
+/.qodana export-ignore
+/qodana.yaml export-ignore
+/docs/QODANA.md export-ignore
+/.github/workflows/qodana.yml export-ignore

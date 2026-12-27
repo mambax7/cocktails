@@ -54,3 +54,10 @@ The module **reuses `mtools`** throughout: `Common\SysUtility`, `Common\Configur
 ## License
 
 GNU GPL 2.0 or later.
+
+## Qodana inspections
+
+The optional Qodana workflow runs alongside existing quality checks. Add this
+repository's `QODANA_TOKEN` secret to enable it; runs without the token print a
+skip notice. See [Qodana setup and scope](docs/QODANA.md). No module-local
+development vendor directory is required.
