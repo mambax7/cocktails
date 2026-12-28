@@ -21,9 +21,9 @@
 
 use Xmf\Module\Admin;
 use Xmf\Request;
-use XoopsModules\Mtools\Common\DirectoryChecker;
-use XoopsModules\Mtools\Common\Configurator;
-use XoopsModules\Mtools\Common\TestdataButtons;
+use Xoops\ModuleTools\Common\DirectoryChecker;
+use Xoops\ModuleTools\Common\Configurator;
+use Xoops\ModuleTools\Common\TestdataButtons;
 use XoopsModules\Cocktails\Helper;
 use XoopsModules\Cocktails\Utility;
 

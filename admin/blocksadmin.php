@@ -14,7 +14,7 @@
 
 use Xmf\Module\Admin;
 use Xmf\Request;
-use XoopsModules\Mtools\Common\Blocksadmin;
+use Xoops\ModuleTools\Common\Blocksadmin;
 use XoopsModules\Cocktails\Helper;
 
 /** @var Admin $adminObject */

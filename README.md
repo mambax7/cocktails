@@ -28,17 +28,17 @@ class/
                  Favorite, Category, Glass, Tag) + their *Handler persistence classes
   Form/          XoopsThemeForm builders
   Helper.php     module helper (handler factory)
-  Utility.php    extends mtools SysUtility (slugify, uniqueSlug, renderStars, ...)
+  Utility.php    extends ModuleTools SysUtility (slugify, uniqueSlug, renderStars, ...)
 ```
 
-The module **reuses `mtools`** throughout: `Common\SysUtility`, `Common\Configurator`,
+The module **reuses `ModuleTools`** throughout: `Common\SysUtility`, `Common\Configurator`,
 `Common\Blocksadmin`, `Common\Migrate`, `Common\DirectoryChecker`, `Common\TestdataButtons`,
 `Module\Installer`, `Module\ModuleContext` and `Module\ConsumerRuntime`.
 
 ## Requirements
 
 - XOOPS >= 2.7.0, PHP >= 8.2, MySQL >= 5.7
-- `mtools` >= 1.2.0 (installed first)
+- ModuleTools (part of XOOPS 2.7.5 and later)
 
 ## Install
 

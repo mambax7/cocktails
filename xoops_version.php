@@ -43,7 +43,6 @@ $modversion = [
     'min_xoops'           => '2.7.0',
     'min_admin'           => '1.2',
     'min_db'              => ['mysql' => '5.7'],
-    'min_modules'         => ['mtools' => '1.2.0'],
     'image'               => 'assets/images/logoModule.png',
     'dirname'             => $moduleDirName,
     'modicons16'          => 'assets/images/icons/16',

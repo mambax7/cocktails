@@ -41,7 +41,7 @@ $pathIcon16 = Admin::iconUrl('', '16');
 $pathIcon32 = Admin::iconUrl('', '32');
 
 // Standard {UP}_* path/URL constants from the shared, helper-backed module context.
-$context = \XoopsModules\Mtools\Module\ModuleContext::fromHelper($helper);
+$context = \Xoops\ModuleTools\Module\ModuleContext::fromHelper($helper);
 $context->defineConstants();
 
 // Module-specific constants not covered by the standard set.

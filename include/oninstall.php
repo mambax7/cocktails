@@ -18,8 +18,8 @@
  * @license         GNU GPL 2.0 or later (https://www.gnu.org/licenses/gpl-2.0.html)
  */
 
-use XoopsModules\Mtools\Common\Configurator;
-use XoopsModules\Mtools\Module\Installer;
+use Xoops\ModuleTools\Common\Configurator;
+use Xoops\ModuleTools\Module\Installer;
 use XoopsModules\Cocktails\Helper;
 use XoopsModules\Cocktails\Utility;
 
@@ -33,9 +33,9 @@ require \dirname(__DIR__) . '/bootstrap.php';
  */
 function xoops_module_pre_install_cocktails(\XoopsModule $module)
 {
-    $mtoolsDependencyError = cocktails_mtools_dependency_error();
-    if ('' !== $mtoolsDependencyError) {
-        $module->setErrors($mtoolsDependencyError);
+    $moduletoolsDependencyError = cocktails_moduletools_dependency_error();
+    if ('' !== $moduletoolsDependencyError) {
+        $module->setErrors($moduletoolsDependencyError);
 
         return false;
     }
@@ -56,9 +56,9 @@ function xoops_module_pre_install_cocktails(\XoopsModule $module)
  */
 function xoops_module_install_cocktails(\XoopsModule $module)
 {
-    $mtoolsDependencyError = cocktails_mtools_dependency_error();
-    if ('' !== $mtoolsDependencyError) {
-        $module->setErrors($mtoolsDependencyError);
+    $moduletoolsDependencyError = cocktails_moduletools_dependency_error();
+    if ('' !== $moduletoolsDependencyError) {
+        $module->setErrors($moduletoolsDependencyError);
 
         return false;
     }

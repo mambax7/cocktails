@@ -20,12 +20,12 @@
 
 use Xmf\Module\Admin;
 use Xmf\Request;
-use XoopsModules\Mtools;
+use Xoops\ModuleTools;
 
 require_once __DIR__ . '/admin_header.php';
 
 $adminObject = Admin::getInstance();
-$feedback    = new Mtools\Common\ModuleFeedback();
+$feedback    = new ModuleTools\Common\ModuleFeedback();
 
 $op                 = Request::getString('op', 'list', 'REQUEST');
 $moduleDirName      = $GLOBALS['xoopsModule']->getVar('dirname');

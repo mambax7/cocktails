@@ -20,16 +20,16 @@ namespace XoopsModules\Cocktails;
  * @license         GNU GPL 2.0 or later (https://www.gnu.org/licenses/gpl-2.0.html)
  */
 
-use XoopsModules\Mtools;
+use Xoops\ModuleTools;
 
 /**
  * Class Utility
  *
- * Inherits the full shared toolbox from mtools (truncateHtml, selectSorting,
+ * Inherits the full shared toolbox from ModuleTools (truncateHtml, selectSorting,
  * getServerStats, checkVerXoops, checkVerPhp, cloneRecord, prepareFolder, ...).
  * Only cocktails-specific helpers live here.
  */
-class Utility extends Mtools\Common\SysUtility
+class Utility extends ModuleTools\Common\SysUtility
 {
     //--------------- Custom module methods -----------------------------
 

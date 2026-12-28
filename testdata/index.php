@@ -19,7 +19,7 @@
  */
 
 use Xmf\Request;
-use XoopsModules\Mtools\Common\TestdataSample;
+use Xoops\ModuleTools\Common\TestdataSample;
 use XoopsModules\Cocktails\Helper;
 
 /** @var Helper $helper */

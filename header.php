@@ -22,7 +22,7 @@
 use XoopsModules\Cocktails\Constants;
 use XoopsModules\Cocktails\Helper;
 use XoopsModules\Cocktails\Utility;
-use XoopsModules\Mtools;
+use Xoops\ModuleTools;
 
 /** @var Utility $utility */
 /** @var Helper $helper */
@@ -30,9 +30,9 @@ require_once \dirname(__DIR__, 2) . '/mainfile.php';
 
 require __DIR__ . '/bootstrap.php';
 
-$mtoolsDependencyError = cocktails_mtools_dependency_error();
-if ('' !== $mtoolsDependencyError) {
-    redirect_header(XOOPS_URL, 3, $mtoolsDependencyError);
+$moduletoolsDependencyError = cocktails_moduletools_dependency_error();
+if ('' !== $moduletoolsDependencyError) {
+    redirect_header(XOOPS_URL, 3, $moduletoolsDependencyError);
     exit;
 }
 
@@ -43,7 +43,7 @@ cocktails_ensure_core_config_defaults();
 
 $helper       = Helper::getInstance();
 $utility      = new Utility();
-$configurator = Mtools\Common\Configurator::forModule($helper);
+$configurator = ModuleTools\Common\Configurator::forModule($helper);
 $copyright    = $configurator->modCopyright;
 
 $modulePath = XOOPS_ROOT_PATH . '/modules/' . $moduleDirName;
